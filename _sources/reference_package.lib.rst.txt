@@ -9,21 +9,21 @@ reference\_package.lib.constants module
 
 .. automodule:: reference_package.lib.constants
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
 reference\_package.lib.example module
 -------------------------------------
 
 .. automodule:: reference_package.lib.example
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: reference_package.lib
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

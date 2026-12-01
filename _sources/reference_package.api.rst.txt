@@ -9,21 +9,21 @@ reference\_package.api.internal module
 
 .. automodule:: reference_package.api.internal
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
 reference\_package.api.public module
 ------------------------------------
 
 .. automodule:: reference_package.api.public
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
 
 Module contents
 ---------------
 
 .. automodule:: reference_package.api
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

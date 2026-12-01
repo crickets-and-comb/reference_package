@@ -16,5 +16,5 @@ Module contents
 
 .. automodule:: reference_package
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
